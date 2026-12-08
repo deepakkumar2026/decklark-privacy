@@ -4,7 +4,7 @@ title: Decklark Privacy Policy
 
 # Decklark Privacy Policy
 
-Effective December 7, 2026 · Windows edition · Published by Deepak Kumar
+Updated December 8, 2026 · Windows edition · Published by Deepak Kumar
 
 ## Offline play and local files
 
@@ -14,7 +14,11 @@ Decklark stores your settings and saved game information on your Windows device.
 
 Online play is optional. Decklark 1.0 does not include a publisher-operated lobby. If you connect using an invitation or a lobby address, the selected host receives your display name, room membership, and game actions to operate the table. Other participants can see your display name and public game actions. If the room is listed, people browsing that lobby may see the participant names. You can use a nickname, choose an unlisted room when hosting, or stay offline.
 
-The host and any network service it uses can receive connection information, such as an IP address. The standard Decklark lobby keeps active room state in memory. A host can enable match archives, and its hosting or network provider may retain logs. Ask the host what it keeps and how to request access or deletion. Decklark's publisher does not operate or control those third-party hosts.
+### IP addresses and network logs
+
+When you connect to an online lobby, your network sends a source IP address to the lobby host or its network provider. They use connection information to route traffic and keep the session working. For a LAN table, this can be a local network IP address. For an internet table, it can be a public-facing IP address. A room invitation can contain the host's network address. Share it only with the people you want to invite.
+
+The standard Decklark lobby keeps active room state in memory. A host can enable match archives, and the host or its network provider may retain connection logs, including IP addresses. The publisher does not receive IP addresses from gameplay through a publisher-operated lobby in this release. To avoid sending game connection data to a lobby, play offline. For questions about access, retention or deletion of records held by a lobby, contact its operator.
 
 ## Reconnecting and managing your data
 
