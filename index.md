@@ -43,3 +43,7 @@ Microsoft handles Store accounts, downloads, and updates under the [Microsoft Pr
 If you email support, the publisher uses the information you provide to respond and investigate the issue. You can use that address to ask about, correct, or request deletion of information you provided to the publisher. Avoid sending passwords, reconnect credentials, or unredacted game logs.
 
 For privacy questions or support, contact [Decklark support](mailto:its.deepak.kumar@outlook.com). Updates to this policy will be posted on this page.
+
+---
+
+[Try the free Decklark card challenge](./challenge/) · [Decklark on Microsoft Store](https://apps.microsoft.com/detail/9P0HDDTV6QX8?cid=dlsite)

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can you sweep the table? · Decklark</title>
+<meta name="description" content="Try three short Seep puzzles, then play with your friends in Decklark for Windows.">
+<link rel="canonical" href="https://deepakkumar2026.github.io/decklark-privacy/challenge/">
+<meta property="og:title" content="Can you sweep the table? · Decklark">
+<meta property="og:description" content="Three hands of Seep. Pick one card to clear the table.">
+<meta property="og:image" content="https://deepakkumar2026.github.io/decklark-privacy/challenge/seep.png">
+<meta property="og:url" content="https://deepakkumar2026.github.io/decklark-privacy/challenge/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+nav{display:flex;gap:16px;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:24px;font-size:15px}
+nav a{background:none;color:#e8deba;border:0;text-decoration:underline}
+#shareLink{width:100%;font-size:16px;padding:10px}
+*{box-sizing:border-box}body{margin:auto;max-width:1060px;padding:clamp(16px,4vw,48px);background:radial-gradient(ellipse at 70% 35%,#154537,transparent 66%),#081914;color:#f7f3df;font:17px/1.55 system-ui,sans-serif;min-height:100vh}
+header,section,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}header{font: bold 29px Georgia;letter-spacing:-1px}header img{width:44px}button,select,a{font:inherit;border:1px solid #ccab6a77;background:#102d25;color:inherit;border-radius:14px;padding:10px 16px;cursor:pointer;text-decoration:none}select{font:16px system-ui}main{display:grid;grid-template-columns:1fr 1.06fr;gap:5%;margin:8vh 0 6vh;align-items:center}
+h1{font:normal clamp(38px,5.8vw,73px)/1.09 Georgia,serif;margin:16px 0;text-wrap:balance}p{color:#c5dace}small{color:#f5ce82;font-weight:650;letter-spacing:.1em}
+article{background:radial-gradient(ellipse at center,#196049,#0b382e 80%);border:1px solid #d5b77999;border-radius:32px;box-shadow:0 25px 50px #0005,inset 0 0 0 6px #031f1877;padding:clamp(16px,3vw,32px);text-align:center}
+.row{justify-content:center;margin:16px auto;gap:clamp(6px,1vw,12px)}.card{padding:0;width:min(25%,90px);aspect-ratio: .72;display:grid;place-content:center;border:1px solid #fff;border-radius:10px;box-shadow:0 6px 11px #0005,inset 0 0 0 4px #f6eddb;background:linear-gradient(140deg,#fffefb,#f8edd8);color:#142934;font:bold clamp(21px,4vw,35px)/1.08 Georgia;transition:.2s}
+.red{color:#ac2e36}.card b{font-size:1.15em}.card:nth-child(1){transform:rotate(-5deg)}.card:last-child{transform:rotate(5deg)}
+button.card:hover:not(:disabled),button.card:focus-visible,.card.won{transform:translateY(-8px);box-shadow:0 0 0 4px #f3c65a,0 6px 18px #0006}
+button:disabled{cursor:auto}button:focus-visible,a:focus-visible{outline:3px solid white}#result{min-height:3.4em;margin:12px 0 0;color:#fff2c5}#next{width:100%}footer{border-top:1px solid #fff2;padding-top:24px;flex-wrap:wrap}footer p{margin:0;max-width:500px}a,#next{background:linear-gradient(145deg,#ffe4a7,#dfad57);font-weight:bold;color:#16281e;text-align:center}
+@media(max-width:740px){main{display:block;margin:24px 0}h1{font-size:36px}article{padding:16px}footer a{width:100%}.card{max-width:63px}.row{margin:10px auto}header{font-size:24px}select{padding:8px}p{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<header><section><img alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiI+DQo8ZGVmcz4NCiA8bGluZWFyR3JhZGllbnQgaWQ9ImphZGUiIHgyPSIwLjMiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjMTQ1NzQ1Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDMxNDEzIi8+PC9saW5lYXJHcmFkaWVudD4NCiA8bGluZWFyR3JhZGllbnQgaWQ9ImdvbGQiIHgxPSIwLjIiIHgyPSIwLjgiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjZmZmNWNkIi8+PHN0b3Agb2Zmc2V0PSIuMzUiIHN0b3AtY29sb3I9IiNlYWI5NjkiLz48c3RvcCBvZmZzZXQ9Ii41NiIgc3RvcC1jb2xvcj0iI2ZmZTZhNSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2FjNjcyYiIvPjwvbGluZWFyR3JhZGllbnQ+DQo8L2RlZnM+DQo8cmVjdCB4PSI1IiB5PSI1IiB3aWR0aD0iNTAyIiBoZWlnaHQ9IjUwMiIgcng9IjExNiIgZmlsbD0idXJsKCNqYWRlKSIgc3Ryb2tlPSJ1cmwoI2dvbGQpIiBzdHJva2Utd2lkdGg9IjEwIi8+DQo8cmVjdCB4PSIyOCIgeT0iMjgiIHdpZHRoPSI0NTYiIGhlaWdodD0iNDU2IiByeD0iOTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2M4YTQ2NyIgc3Ryb2tlLXdpZHRoPSIzIi8+DQo8cGF0aCBmaWxsPSJ1cmwoI2dvbGQpIiBkPSJNMjU2IDYyIEMyMTIgMTM4IDcyIDIwMyA3MiAyOTQgQzcyIDM4MyAxNzcgNDA3IDIzNCAzNDAgUTIyOCAzOTEgMTg0IDQzMyBIMzI4IFEyODQgMzkxIDI3OCAzNDAgQzMzNSA0MDcgNDQwIDM4MyA0NDAgMjk0IEM0NDAgMjAzIDMwMCAxMzggMjU2IDYyWiIvPg0KPHBhdGggZmlsbD0iIzA5MmQyNSIgZD0iTTEwNCAzMjUgUTE3MyAzMTcgMjEyIDI3OSBRMTczIDI4NiAxMzAgMjQ5IFExNzYgMjYzIDIwNSAyNTEgUTE4MSAyNDMgMTYwIDIxNCBRMjExIDIzNSAyMzggMjIzIFEyMjAgMjA5IDIxMSAxODYgUTI1OSAyMTggMjg3IDIzMyBDMzA5IDIyMSAzMTkgMTgzIDM1NSAyMTMgTDM4OSAyMTYgTDM1NCAyMjcgQzMyMiAyODMgMjc3IDMxMiAyMTggMzA0IFExODAgMzIzIDEwNCAzMjVaIi8+DQo8Y2lyY2xlIGN4PSIzMzciIGN5PSIyMTMiIHI9IjQuNSIgZmlsbD0iI2ZmZGY5MSIvPg0KPC9zdmc+">Decklark</section><select aria-label="Language"><option value="en">English</option><option value="hi">हिन्दी</option><option value="es">Español</option></select></header>
+<main><div><small id="count"></small><h1></h1><p id="hint"></p></div>
+<article><small id="floorLabel"></small><div class="row" id="floor"></div><small id="handLabel"></small><div class="row" id="hand"></div>
+<p id="result" role="status"></p><button id="next" hidden></button></article></main>
+<footer><p id="pitch"></p><a id="install" href="https://apps.microsoft.com/detail/9P0HDDTV6QX8?cid=dlpuzzle"></a></footer>
+<nav><button id="share">Copy challenge link</button><a id="policy" href="../">Privacy</a><input id="shareLink" aria-label="Challenge URL" readonly hidden></nav>
+<script>
+const $=s=>document.querySelector(s);
+const copy={
+ en:["Can you sweep the table?","Pick one card. Capture groups that add up to its value. Take every card on the table to win. J = 11, Q = 12, K = 13.","TABLE","YOUR HAND","Try again. Each group must equal the card you play.","Sweep!","Next hand →","Play again","Eight games for Windows. Play solo or meet friends at a private table. No Decklark account needed.","Get Decklark free ↗"],
+ hi:["क्या आप सीप लगा सकते हैं?","एक पत्ता चुनें। हर समूह का जोड़ आपके पत्ते के बराबर होना चाहिए। सारे पत्ते उठाएँ और सीप लगाएँ। J = 11, Q = 12, K = 13।","ज़मीन पर","आपके पत्ते","फिर कोशिश करें। हर समूह का जोड़ आपके पत्ते के बराबर होना चाहिए।","सीप लग गई!","अगली चाल →","फिर खेलें","Windows पर आठ खेल। अकेले खेलें या दोस्तों के साथ निजी टेबल पर मिलें। Decklark खाते की ज़रूरत नहीं।","मुफ़्त डाउनलोड करें ↗"],
+ es:["¿Puedes llevarte toda la mesa?","Elige una carta. Cada grupo debe sumar el valor de tu carta. Llévate todas las cartas de la mesa para ganar. J = 11, Q = 12, K = 13.","MESA","TU MANO","Inténtalo de nuevo. Cada grupo debe sumar el valor de tu carta.","¡Barrida!","Siguiente mano →","Jugar de nuevo","Ocho juegos para Windows. Juega en solitario o invita a tus amigos a una mesa privada. Sin cuenta de Decklark.","Descargar gratis ↗"]
+};
+const hands=[[[8,2],[8,10,9],10,"8 + 2 = 10"],[[5,7,12],[12,7,11],12,"5 + 7 = Q · Q = 12"],[[9,6,4,7],[11,12,13],13,"9 + 4 = K · 6 + 7 = K"]];
+let index=0;
+const lang=$('select');
+lang.value=Object.hasOwn(copy,location.hash.slice(1))?location.hash.slice(1):'en';
+function render(){
+ const t=copy[lang.value], [table,options,answer,why]=hands[index];
+ $('#share').textContent={en:'Copy challenge link',hi:'चुनौती का लिंक कॉपी करें',es:'Copiar enlace del reto'}[lang.value];
+ $('#policy').textContent={en:'Privacy',hi:'गोपनीयता',es:'Privacidad'}[lang.value];
+ $('#shareLink').hidden=true;
+ document.documentElement.lang=lang.value;
+ document.title=t[0]+' · Decklark';
+ $('#count').textContent='SEEP   /   0'+(index+1)+' — 03';
+ ['h1','#hint','#floorLabel','#handLabel','#pitch','#install'].forEach((s,i)=>$(s).textContent=t[[0,1,2,3,8,9][i]]);
+ $('#install').href='https://apps.microsoft.com/detail/9P0HDDTV6QX8?cid=dlpuzzle'+lang.value;
+ $('#result').textContent='';$('#next').hidden=true;
+ function deal(target,values,playable){
+   $(target).replaceChildren(...values.map((v,i)=>{
+     const c=document.createElement(playable?'button':'span');
+     const suit=(i+(playable?(index===1?1:2):0))%4;
+     c.className='card'+(suit%2?' red':'');
+     c.textContent=({11:'J',12:'Q',13:'K'})[v]||v;
+     const pip=document.createElement('b');pip.textContent='♠♥♣♦'[suit];c.append(pip);
+     if(playable)c.onclick=()=>{
+       if(v!==answer){$('#result').textContent=t[4];return}
+       c.classList.add('won');
+       document.querySelectorAll('#hand button').forEach(b=>b.disabled=true);
+       $('#result').textContent=t[5]+'  '+why;
+       $('#next').textContent=t[index===2?7:6];$('#next').hidden=false;$('#next').focus({preventScroll:true});
+     };
+     return c;
+   }));
+ }
+ deal('#floor',table,false);deal('#hand',options,true);
+}
+$('#next').onclick=()=>{index=(index+1)%3;render();$('#hand button').focus({preventScroll:true})};
+$('#share').onclick=async()=>{
+ const link=document.querySelector('link[rel=canonical]').href+'#'+lang.value;
+ try{
+  await navigator.clipboard.writeText(link);
+  $('#share').textContent={en:'Link copied ✓',hi:'लिंक कॉपी हुआ ✓',es:'Enlace copiado ✓'}[lang.value];
+ }catch{
+  const field=$('#shareLink');field.value=link;field.hidden=false;field.select();
+ }
+};
+lang.onchange=()=>{location.hash=lang.value;render()};render();
+</script></html>
