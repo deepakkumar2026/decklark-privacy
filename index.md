@@ -4,11 +4,23 @@ title: Decklark Privacy Policy
 
 # Decklark Privacy Policy
 
-Updated December 19, 2026 · Windows edition · Published by Deepak Kumar
+Updated December 23, 2026 · Windows edition · Published by Deepak Kumar
 
 ## Offline play and local files
 
 Decklark stores your settings and saved game information on your Windows device. This can include your chosen display name, appearance and sound preferences, locally saved deal reviews, daily challenges, achievements, level, streaks and match history. Portraits and table images you choose are used on your device and are not sent to other players. Offline moves stay on your device. If you host an online table while playing offline, the waiting room stays connected until you leave it or close Decklark.
+
+## Optional play statistics on Windows
+
+Starting with Windows version 1.3.0, where available, sharing starts off. Adults aged 18 or over can choose Game library → Play statistics, read this notice and give permission. All games work without sharing. Your choice applies to this Windows profile, including later sessions. Leave sharing off if children or other people use your profile.
+
+We use counts to understand which games people play, how often they return, and whether tutorials and internet matchmaking work. After you agree, Decklark counts opt-ins, app opens, game selections, play sessions, active days and months, first and repeat play, completed deals and lessons, online play, searches and pairings. These counts include activity in offline games when connected. We include the app version. We do not send your name, account or device identifiers, cards, moves, photos, room codes, saved games or free text with statistics. We do not sell these reports, show targeted advertising or use them to profile individual players.
+
+Decklark keeps your choice, first and latest play days, monthly frequency and flags for counting games and completions in the local Windows app data folder. It does not backfill activity from before consent. On your device we use the date to calculate repeat play without uploading your history. In-memory batches are sent over HTTPS to our Cloudflare service. Cloudflare processes your IP address and technical connection information to deliver and secure requests. Processing may take place outside your country. See [Cloudflare’s privacy policy](https://www.cloudflare.com/privacypolicy/). Our statistics service does not record IP addresses or keep individual reports. It adds counts to restricted daily totals by game, measure and version. We remove older totals daily, keeping 90 UTC calendar days. Cloudflare recovery copies can remain for up to another seven days on the free plan. We apply the same 90-day limit to private exports.
+
+Choose Game library → Play statistics → Stop sharing to cancel pending reports, clear local counting information and stop future reports. A report already delivered cannot be recalled. Combined totals contain no identifier that lets us find or remove your contribution. You may enable sharing again later. Turning off statistics does not erase your game progress or change Microsoft’s separate Store diagnostics.
+
+For questions, access, corrections, objections, withdrawal or deletion requests, contact the Decklark publisher at its.deepak.kumar@outlook.com. You may also contact your local data protection authority. Please do not send passwords, game histories or private invitation codes.
 
 ## Online tables
 
@@ -30,7 +42,7 @@ Nearby sends a local network discovery message containing the game identifier an
 
 When you connect to an online lobby, your network sends a source IP address to the lobby host or its network provider. They use connection information to route traffic and keep the session working. For a LAN table, this can be a local network IP address. For an internet table, it can be a public-facing IP address. A room invitation can contain the host's network address. Share it only with the people you want to invite.
 
-The standard Decklark lobby keeps active room state in memory. A host can enable match archives, and the host or its network provider may retain connection logs, including IP addresses. To avoid gameplay network connections, leave any waiting room or online game and play offline. For questions about access, retention or deletion of records held by a lobby, contact its operator.
+The standard Decklark lobby keeps active room state in memory. A host can enable match archives, and the host or its network provider may retain connection logs, including IP addresses. To avoid gameplay network connections, leave any waiting room or online game, turn off optional play statistics and play offline. For questions about access, retention or deletion of records held by a lobby, contact its operator.
 
 ## Reconnecting and managing your data
 
