@@ -23,7 +23,7 @@ button:disabled{cursor:auto}button:focus-visible,a:focus-visible{outline:3px sol
 @media(max-width:740px){main{display:block;margin:24px 0}h1{font-size:36px}article{padding:16px}footer a{width:100%}.card{max-width:63px}.row{margin:10px auto}header{font-size:24px}select{padding:8px}p{font-size:16px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 #preview{margin:32px auto 8px;max-width:820px}
-#preview video{border:1px solid #ccab6a88;border-radius:20px;width:100%;background:#071b17;display:block;aspect-ratio:16/9}
+#short{max-width:520px;margin:18px auto;text-align:center;color:#f5d39a}#short summary{cursor:pointer;padding:14px;border:1px solid #c7a56a66;border-radius:16px;margin-bottom:12px}#short a{color:#ffda91}#preview video{border:1px solid #ccab6a88;border-radius:20px;width:100%;background:#071b17;display:block;aspect-ratio:16/9}
 #preview summary{cursor:pointer;padding:16px 0;color:#f7d590;font-weight:600}
 #preview a{display:inline-block;margin:14px auto}
 #today{margin-top:12px;max-width:100%;color:#ffe1a1}
@@ -34,6 +34,10 @@ button:disabled{cursor:auto}button:focus-visible,a:focus-visible{outline:3px sol
 <article><small id="floorLabel"></small><div class="row" id="floor"></div><small id="handLabel"></small><div class="row" id="hand"></div>
 <p id="result" role="status"></p><button id="next" hidden></button></article></main>
 <footer><p id="pitch"></p><a id="install" href="https://apps.microsoft.com/detail/9P0HDDTV6QX8?cid=dlpuzzle"></a></footer>
+<details id="short"><summary></summary>
+<video controls playsinline preload="none" width="324" height="576" style="max-width:100%;height:auto;border-radius:18px" poster="Decklark-quiz.jpg" aria-label="Seep · 8 + 2">
+<source src="Decklark-Seep.mp4" type="video/mp4">
+</video><p id="shortText"></p><a id="shortInstall"></a></details>
 <details id="preview"><summary></summary>
 <video controls playsinline preload="none" poster="cover.jpg">
 <source src="Decklark.mp4" type="video/mp4">
@@ -80,6 +84,11 @@ function render(){
  $('#record').textContent='';
  $('#today').textContent=words[Number(daily)];
  $('#preview summary').textContent=words[2];
+ const shortCopy={en:["Play the 10-second Seep challenge","Which card takes both the 8 and the 2? Pause before the reveal."],hi:["10 सेकंड की सीप चुनौती","8 और 2 दोनों किस पत्ते से उठेंगे? जवाब से पहले रोकें।"],es:["Reto de Seep en 10 segundos","¿Qué carta recoge el ocho y el dos? Pausa antes de la respuesta."]}[lang.value];
+ $('#short summary').textContent=shortCopy[0];
+ $('#shortText').textContent=shortCopy[1];
+ $('#shortInstall').textContent=t[9];
+ $('#shortInstall').href='https://apps.microsoft.com/detail/9P0HDDTV6QX8?cid=dlshort'+lang.value;
  $('#watchInstall').textContent=t[9];
  $('#watchInstall').href='https://apps.microsoft.com/detail/9P0HDDTV6QX8?cid=dlfilm'+lang.value;
  $('#share').textContent={en:'Copy challenge link',hi:'चुनौती का लिंक कॉपी करें',es:'Copiar enlace del reto'}[lang.value];
@@ -128,4 +137,8 @@ $('#share').onclick=async()=>{
  }
 };
 lang.onchange=()=>{correct=0;index=0;location.hash=lang.value;render()};render();
+if(new URLSearchParams(location.search).get('clip')==='seep'){
+ $('#short').open=true;
+ $('#short').scrollIntoView({block:'start'});
+}
 </script></html>
